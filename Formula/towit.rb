@@ -1,8 +1,8 @@
 class Towit < Formula
   desc "Searchable archive of your Claude Code conversations"
   homepage "https://github.com/chrisbloom7/to-wit"
-  url "https://github.com/chrisbloom7/to-wit/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "3265a39f4c8b6e7293c482851915c7ce9835c2e95084e58018372686ac9f03f0"
+  url "https://github.com/chrisbloom7/to-wit/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "dcf157d4a568e1d561e272b2395edb9feaea0e25b889db7dd09155ae250f420b"
   license "GPL-3.0-only"
 
   depends_on "python@3.15"
