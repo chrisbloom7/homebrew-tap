@@ -26,3 +26,14 @@ brew "<formula>"
 ## Documentation
 
 `brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Please read the [Code of Conduct](CODE_OF_CONDUCT.md) first, and
+see [SUPPORT.md](SUPPORT.md) for where to ask questions and [SECURITY.md](SECURITY.md) for reporting
+vulnerabilities.
+
+## License
+
+[MIT](LICENSE). Each formula installs software that carries its own license (see the `license` line in
+the formula).
